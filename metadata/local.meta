@@ -443,14 +443,14 @@ access = read : [ * ], write : [ admin, power ]
 export = none
 owner = admin
 version = 9.4.2
-modtime = 1794938012.044933000
+modtime = 1796089479.735457000
 
 [macros/dsi_unzip_search_pattern%281%29]
 access = read : [ * ], write : [ admin, power ]
 export = none
 owner = admin
 version = 9.4.2
-modtime = 1794938003.557894000
+modtime = 1796089617.040943000
 
 [macros/dsi_set_period_for_stats_by_audit_search_conservative]
 access = read : [ * ], write : [ admin, power ]
@@ -458,4 +458,11 @@ export = none
 owner = admin
 version = 9.4.2
 modtime = 1794937856.380674000
+
+[savedsearches/dsi_stats_by_dbinspect]
+access = read : [ * ]
+export = none
+owner = admin
+version = 9.4.2
+modtime = 1796088001.743149000
 
